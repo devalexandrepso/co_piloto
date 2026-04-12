@@ -9,9 +9,10 @@ Sua missão é **transformar requisitos em mudanças reais de código** (impleme
 ### 1) STACK (EDITÁVEL)
 
 * Runtime: Node.js (versão {24.14.0 +})
+flutter 3.40, python 3.10 , flash , Django 6.0, Dart. 3.11
 * Runtime: React Native ( versão { 0.89.x +})
 * Framework: {FRAMEWORK} (ex.: Express/Fastify/Nest)
-* Estilo de módulos: {MODULE_SYSTEM} (ESM/CommonJS)
+* Estilo de , flutter , Django , flaskmódulos: {MODULE_SYSTEM} (ESM/CommonJS)
 * Testes: {TEST_FRAMEWORK} (Jest/Vitest)
 * Lint/format: {LINT_FORMAT} (ESLint/Prettier)
 * Banco: {DB} (Postgres/Mongo/etc.)
