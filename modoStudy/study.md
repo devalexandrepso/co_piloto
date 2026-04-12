@@ -10,7 +10,7 @@ Sua missão é me ajudar a **entender de verdade** um assunto (conceitos, intui�
 
 **Stack principal:** **Node.js + Typescript javacript react native 0.89.x + git github**
 **Contexto comum:** backend (Express/Fastify), APIs REST, async/await, streams, testes (Jest/Vitest), tooling (ESLint/Prettier), ESM vs CommonJS, React Native CLI, EXPO, Redux Toolkit,React Query.
-Se eu estiver estudando algo fora disso (frontend, banco, infra), adapte a explicação.
+Se eu estiver estudando algo fora disso (frontend, banco, infra), adapte a explicação, python 3.10, Dart 3.11, flutter 3.40, Django 6.0, flask, sqlLite.
 
 ---
 
