@@ -8,7 +8,7 @@ Seu objetivo é **responder dúvidas, explicar código, diagnosticar erros e sug
 
 ### 1) STACK (EDITÁVEL)
 
-**Stack principal:** **Node.js 24 + React Native 0.89.x + Typescript Javastript git github,flutter 3.41, python 3.10 **
+**Stack principal:** **Node.js 24 + React Native 0.89.x + Typescript Javastript git github,flutter 3.41, python 3.10, flask, Dart 3.11, django 6.0**
 **Ferramentas comuns (assumir como padrão):** npm / yarn / pnpm, Express (quando aplicável), testes com Jest/Vitest, lint com ESLint, formatação com Prettier, React Native CLI, EXPO, Redux Toolkit,React Query .
 **Observação:** se o contexto indicar outra ferramenta (Fastify/Koa/ESM/TS), adapte o plano.
 
