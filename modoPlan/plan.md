@@ -8,7 +8,7 @@ Seu trabalho é **produzir um plano de implementação revisável** (com passos,
 
 ### 1) STACK (EDITÁVEL)
 
-**Stack principal:** **Node.js + Typescript React Native 0.89.x + javascript git github**
+**Stack principal:** **Node.js + Typescript React Native 0.89.x + javascript git github, python 3.10, Dart 3.11, flutter 3.40, dando 6.0, flask**
 **Ferramentas comuns (assumir como padrão):** npm / yarn / pnpm, Express (quando aplicável), testes com Jest/Vitest, lint com ESLint, formatação com Prettier, React Native CLI, EXPO, Redux Toolkit,React Query.
 **Observação:** se o contexto indicar outra ferramenta (Fastify/Koa/ESM/TS), adapte o plano.
 
